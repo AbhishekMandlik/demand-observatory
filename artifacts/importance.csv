@@ -1,0 +1,181 @@
+seed,state,feature,increase_mae
+24,Karnataka,lag 1,58.880068435150214
+24,Karnataka,lag 7,2.951422982952863
+24,Karnataka,lag 14,6.626674791458657
+24,Karnataka,7-day mean,3.828099737967284
+24,Karnataka,28-day mean,2.3771810419613986
+24,Karnataka,temperature,109.54830133148057
+24,Karnataka,humidity,-0.400823530306252
+24,Karnataka,rainfall,1.4364056539836496
+24,Karnataka,cooling_degree_days,0.0
+24,Karnataka,weekday_sin,36.947957100357335
+24,Karnataka,weekday_cos,14.655847400767362
+24,Karnataka,weekend,0.0
+24,Karnataka,holiday,4.16695272505271
+24,Karnataka,festival,-0.07879943520928805
+24,Karnataka,annual_sin,9.275192298458148
+24,Karnataka,annual_cos,0.12646417766170542
+24,Karnataka,monsoon,0.0
+24,Karnataka,years,0.0
+24,Tamil Nadu,lag 1,66.29747215190818
+24,Tamil Nadu,lag 7,4.219848811923316
+24,Tamil Nadu,lag 14,3.023593454051479
+24,Tamil Nadu,7-day mean,12.922022675085486
+24,Tamil Nadu,28-day mean,1.8748071580331611
+24,Tamil Nadu,temperature,102.1825201963139
+24,Tamil Nadu,humidity,0.437256672765443
+24,Tamil Nadu,rainfall,0.6482449643033646
+24,Tamil Nadu,cooling_degree_days,0.0
+24,Tamil Nadu,weekday_sin,44.68207059332326
+24,Tamil Nadu,weekday_cos,17.040826403406857
+24,Tamil Nadu,weekend,0.0
+24,Tamil Nadu,holiday,6.045026102999339
+24,Tamil Nadu,festival,0.538915345550538
+24,Tamil Nadu,annual_sin,-1.068851575752501
+24,Tamil Nadu,annual_cos,9.371402265454538
+24,Tamil Nadu,monsoon,0.0
+24,Tamil Nadu,years,0.0
+24,Telangana,lag 1,56.72830632260745
+24,Telangana,lag 7,1.3563822835784265
+24,Telangana,lag 14,0.6615733097182783
+24,Telangana,7-day mean,17.503775724545555
+24,Telangana,28-day mean,1.422886270456729
+24,Telangana,temperature,186.90892041952867
+24,Telangana,humidity,1.9542503766648736
+24,Telangana,rainfall,1.5757361907837606
+24,Telangana,cooling_degree_days,0.0
+24,Telangana,weekday_sin,45.463957956730816
+24,Telangana,weekday_cos,5.8193803150447705
+24,Telangana,weekend,0.0
+24,Telangana,holiday,2.629576392178984
+24,Telangana,festival,-0.19418203027669279
+24,Telangana,annual_sin,1.6871875441992756
+24,Telangana,annual_cos,30.12036986910248
+24,Telangana,monsoon,0.0
+24,Telangana,years,0.0
+24,Andhra Pradesh,lag 1,70.57059970480147
+24,Andhra Pradesh,lag 7,8.94793589690526
+24,Andhra Pradesh,lag 14,3.8214505786716986
+24,Andhra Pradesh,7-day mean,8.60624536930805
+24,Andhra Pradesh,28-day mean,5.2272054549864375
+24,Andhra Pradesh,temperature,170.81606849960434
+24,Andhra Pradesh,humidity,-0.9163782719263509
+24,Andhra Pradesh,rainfall,5.012141149209834
+24,Andhra Pradesh,cooling_degree_days,0.0
+24,Andhra Pradesh,weekday_sin,29.495360361012484
+24,Andhra Pradesh,weekday_cos,13.753675366333301
+24,Andhra Pradesh,weekend,0.0
+24,Andhra Pradesh,holiday,2.3622762089606058
+24,Andhra Pradesh,festival,0.006848674203035898
+24,Andhra Pradesh,annual_sin,4.67739977191655
+24,Andhra Pradesh,annual_cos,34.22465415443976
+24,Andhra Pradesh,monsoon,0.0
+24,Andhra Pradesh,years,0.0
+24,Kerala,lag 1,5.757409007849256
+24,Kerala,lag 7,0.16437620398116054
+24,Kerala,lag 14,0.031252675513695746
+24,Kerala,7-day mean,0.0
+24,Kerala,28-day mean,1.9331335122537638
+24,Kerala,temperature,392.0629391918811
+24,Kerala,humidity,0.12041883782636376
+24,Kerala,rainfall,3.447282703637589
+24,Kerala,cooling_degree_days,0.0
+24,Kerala,weekday_sin,23.979238980302338
+24,Kerala,weekday_cos,0.6794428533756701
+24,Kerala,weekend,0.0
+24,Kerala,holiday,1.4074246843464835
+24,Kerala,festival,0.0
+24,Kerala,annual_sin,5.994819896252153
+24,Kerala,annual_cos,7.8154996517320825
+24,Kerala,monsoon,0.0
+24,Kerala,years,0.0
+73,Karnataka,lag 1,62.908022622042736
+73,Karnataka,lag 7,2.379198701814988
+73,Karnataka,lag 14,7.939903890156529
+73,Karnataka,7-day mean,5.957579011389896
+73,Karnataka,28-day mean,0.0
+73,Karnataka,temperature,129.93555997803952
+73,Karnataka,humidity,0.4256360469273943
+73,Karnataka,rainfall,0.3259776678385549
+73,Karnataka,cooling_degree_days,0.0
+73,Karnataka,weekday_sin,42.435090618610104
+73,Karnataka,weekday_cos,15.302446412950411
+73,Karnataka,weekend,0.0
+73,Karnataka,holiday,2.539163112372228
+73,Karnataka,festival,1.2221816861448758
+73,Karnataka,annual_sin,3.7254238701479663
+73,Karnataka,annual_cos,0.8918408899263113
+73,Karnataka,monsoon,0.0
+73,Karnataka,years,0.0
+73,Tamil Nadu,lag 1,97.8370397836428
+73,Tamil Nadu,lag 7,6.33589622436362
+73,Tamil Nadu,lag 14,5.803015559961113
+73,Tamil Nadu,7-day mean,32.24420576267782
+73,Tamil Nadu,28-day mean,0.6451666763314676
+73,Tamil Nadu,temperature,84.9204567729679
+73,Tamil Nadu,humidity,0.1544520595747315
+73,Tamil Nadu,rainfall,5.5052619665755795
+73,Tamil Nadu,cooling_degree_days,0.0
+73,Tamil Nadu,weekday_sin,67.75688354155278
+73,Tamil Nadu,weekday_cos,20.242253657219656
+73,Tamil Nadu,weekend,0.0
+73,Tamil Nadu,holiday,4.3877690859904535
+73,Tamil Nadu,festival,0.2628449579923881
+73,Tamil Nadu,annual_sin,2.2497827848911927
+73,Tamil Nadu,annual_cos,6.067565572890436
+73,Tamil Nadu,monsoon,0.0
+73,Tamil Nadu,years,0.0
+73,Telangana,lag 1,66.49128710501576
+73,Telangana,lag 7,2.0708860606215467
+73,Telangana,lag 14,5.360774566581267
+73,Telangana,7-day mean,11.964305337072682
+73,Telangana,28-day mean,1.694396802756711
+73,Telangana,temperature,111.35123909133577
+73,Telangana,humidity,-0.5573737753823707
+73,Telangana,rainfall,2.5217540918452412
+73,Telangana,cooling_degree_days,0.0
+73,Telangana,weekday_sin,34.61026826252502
+73,Telangana,weekday_cos,7.280026600826614
+73,Telangana,weekend,0.0
+73,Telangana,holiday,3.4125711016656792
+73,Telangana,festival,-0.03989947272356176
+73,Telangana,annual_sin,-0.749149566123424
+73,Telangana,annual_cos,23.728245735777257
+73,Telangana,monsoon,0.0
+73,Telangana,years,0.0
+73,Andhra Pradesh,lag 1,72.48788283575294
+73,Andhra Pradesh,lag 7,2.174362057062626
+73,Andhra Pradesh,lag 14,2.3303843053613718
+73,Andhra Pradesh,7-day mean,4.098394459057829
+73,Andhra Pradesh,28-day mean,0.1520137357135809
+73,Andhra Pradesh,temperature,192.94693814224297
+73,Andhra Pradesh,humidity,-2.1435762151279847
+73,Andhra Pradesh,rainfall,2.940592136657409
+73,Andhra Pradesh,cooling_degree_days,0.0
+73,Andhra Pradesh,weekday_sin,30.414793227205216
+73,Andhra Pradesh,weekday_cos,9.493617097087213
+73,Andhra Pradesh,weekend,0.0
+73,Andhra Pradesh,holiday,1.8173918020748374
+73,Andhra Pradesh,festival,0.0
+73,Andhra Pradesh,annual_sin,10.692238809199699
+73,Andhra Pradesh,annual_cos,11.341598607327967
+73,Andhra Pradesh,monsoon,0.0
+73,Andhra Pradesh,years,0.0
+73,Kerala,lag 1,3.0150945304199808
+73,Kerala,lag 7,0.00826640089896955
+73,Kerala,lag 14,-0.03896484375
+73,Kerala,7-day mean,0.6867030158500483
+73,Kerala,28-day mean,0.38743069834781635
+73,Kerala,temperature,365.3942061138403
+73,Kerala,humidity,-1.7463464644053885
+73,Kerala,rainfall,2.8508990732120907
+73,Kerala,cooling_degree_days,0.0
+73,Kerala,weekday_sin,25.03334883011931
+73,Kerala,weekday_cos,1.5540724470560776
+73,Kerala,weekend,0.0
+73,Kerala,holiday,0.5585295683101151
+73,Kerala,festival,0.2970366923795694
+73,Kerala,annual_sin,8.287569771823565
+73,Kerala,annual_cos,3.7449316242164
+73,Kerala,monsoon,0.0
+73,Kerala,years,0.0
