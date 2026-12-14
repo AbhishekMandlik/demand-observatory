@@ -22,4 +22,4 @@ Now I introduce a hidden demand shock. The future load changes, but the model re
 
 **1:47–2:00 · Methodology and downloads**
 
-These independent simulations use no proprietary data. OpenAI Codex assisted with implementation and testing. Operational reliability would require validation on real observations.
+These independent simulations use no proprietary data. AI tools assisted with implementation and testing. Operational reliability would require validation on real observations.

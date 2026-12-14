@@ -57,4 +57,4 @@ The multivariate LSTM benefited from exogenous inputs in this experiment. The hy
 
 [Methods and references](methods.md). This independent synthetic study has not undergone peer review or operational validation.
 
-OpenAI Codex assisted with software development, testing, experiment execution and documentation. The data and analysis are independent of the internship that motivated the forecast horizon.
+AI tools assisted with software development, testing, experiment execution and documentation. The data and analysis are independent of the internship that motivated the forecast horizon.

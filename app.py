@@ -56,7 +56,7 @@ st.markdown(
     unsafe_allow_html=True,
 )
 st.caption(
-    "Abhishek Mandlik · Independent computational study · OpenAI Codex assisted with software, tests and documentation."
+    "Abhishek Mandlik · Independent computational study · AI tools assisted with software, tests and documentation."
 )
 st.title("Forecasting electricity demand" if page == PAGES[0] else page)
 st.markdown(f'<div class="note">{DISCLAIMER}</div>', unsafe_allow_html=True)
@@ -125,6 +125,22 @@ def csv(label, df, name):
 
 
 if page == PAGES[0]:
+    st.write(
+        "Grid operators plan how much electricity to supply before they know what households, businesses and industry will use. Hot weather can increase air-conditioning demand, while holidays and weekends can change when people use power."
+    )
+    a, b, c = st.columns(3)
+    a.markdown(
+        "**Inputs**  \nEarlier demand, calendar information and simulated weather forecasts. Each model uses a different subset."
+    )
+    b.markdown(
+        "**Output**  \nOne forecast of daily average demand per day, in megawatts (MW), up to 15 days ahead."
+    )
+    c.markdown(
+        "**Read the chart**  \nIn the laboratory, the forecast line shows what the model expects. The shaded intervals show a range of plausible outcomes."
+    )
+    st.info(
+        "Start in **Forecasting laboratory**. Pick a state and keep the default 15-day forecast. Compare the model's line with the simulated demand, then try the same model in **Scenario robustness** to see what changes during a heatwave."
+    )
     st.markdown("### Which forecasts hold up when demand changes?")
     st.write(
         "Across five synthetic southern Indian grids, compare how statistical, boosted-tree and recurrent models respond to changing weather, weekly routines and unexpected changes in demand."
@@ -162,6 +178,9 @@ if page == PAGES[0]:
     )
 
 elif page == PAGES[1]:
+    st.write(
+        "Explore how demand varies with weather, season and day of the week. Select a state and date range to see the simulated measurements behind the forecasts."
+    )
     a, b, c = st.columns(3)
     state = a.selectbox("State", STATES)
     seed = b.number_input("Generator seed", 0, 2**31 - 1, 24)
@@ -252,6 +271,9 @@ elif page == PAGES[1]:
     csv("Download selected observations", g, "synthetic-demand.csv")
 
 elif page == PAGES[2]:
+    st.write(
+        "Read this from left to right. History shows what the model knew when it issued the forecast. The forecast and actual lines show what it expected and what the simulator produced afterward."
+    )
     a, b, c, dcol = st.columns(4)
     state = a.selectbox("State", STATES)
     model = b.selectbox("Model", MODELS, index=5)
@@ -334,6 +356,9 @@ elif page == PAGES[2]:
     csv("Download this forecast", g, "forecast.csv")
 
 elif page == PAGES[3]:
+    st.write(
+        "Compare forecasts made for the same dates. Lower average error means the forecast was closer to the simulated demand. Positive skill means it beat the reference forecast that repeats the previous week."
+    )
     a, b, c, dcol = st.columns(4)
     state = a.selectbox("State", ["All states"] + STATES)
     seed = b.selectbox("Seed", ["Both seeds", 24, 73])
@@ -437,6 +462,9 @@ elif page == PAGES[3]:
     csv("Download leaderboard", ranked, "leaderboard.csv")
 
 elif page == PAGES[4]:
+    st.write(
+        "Try a heatwave or a sudden jump in demand. See how far forecasts moved from the simulated outcome and how often the shaded ranges captured it."
+    )
     a, b, c = st.columns(3)
     state = a.selectbox("State", STATES)
     seed = choose_seed(b)
@@ -494,6 +522,9 @@ elif page == PAGES[4]:
     csv("Download paired scenario scores", both, "scenario-scores.csv")
 
 else:
+    st.write(
+        "This page describes how the simulator, forecasting models and evaluation were built. Download the Python source or forecast records to reproduce the analysis."
+    )
     st.markdown((ROOT / "reports/methods.md").read_text())
     st.subheader("Reproduce the study")
     buf = BytesIO()

@@ -8,7 +8,6 @@ An interactive electricity-demand forecasting study across five synthetic southe
 
 > This is an independent computational research demonstration inspired by my previous experience in electricity demand forecasting. All electricity demand observations, weather variables and experimental scenarios are synthetically generated. No proprietary company data, confidential information or internal software has been used. The results are illustrative and do not represent actual electricity demand forecasts or validated operational models.
 
-![Research overview](reports/screenshots/overview.png)
 
 ## Run locally
 
@@ -40,7 +39,6 @@ To repeat the browser checks, start the app, install Chromium with `python -m pl
 - **Scenario robustness** compares matched origins and innovations. Change event intensity and duration while keeping model weights fixed.
 - **Methodology & downloads** includes equations, modeling assumptions, the Python source and the full prediction-level evaluation files.
 
-![Forecasting laboratory](reports/screenshots/forecast.png)
 
 ## Design and measured results
 
@@ -58,7 +56,7 @@ The source ZIP can regenerate the artifacts with the research dependencies. For 
 
 ## Authorship and licensing
 
-Abhishek Mandlik developed the research question and project brief. OpenAI Codex assisted with implementation, tests, experiment execution and documentation. The quantitative findings come from executed synthetic experiments. [Citation metadata](CITATION.cff)
+Abhishek Mandlik developed the research question and project brief. AI tools assisted with implementation, tests, experiment execution and documentation. The quantitative findings come from executed synthetic experiments. [Citation metadata](CITATION.cff)
 
 The proposed [MIT license](LICENSE) covers this project's original code, documentation and synthetic outputs. It permits reuse, modification and commercial redistribution with the copyright and permission notices intact. It provides no warranty. [MIT terms](https://opensource.org/license/mit)
 
