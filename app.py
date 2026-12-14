@@ -55,9 +55,7 @@ st.markdown(
     '<div class="kicker">Power systems &nbsp; / &nbsp; Computational study</div>',
     unsafe_allow_html=True,
 )
-st.caption(
-    "Abhishek Mandlik · Independent computational study · AI tools assisted with software, tests and documentation."
-)
+st.caption("Abhishek Mandlik · Independent computational study")
 st.title("Forecasting electricity demand" if page == PAGES[0] else page)
 st.markdown(f'<div class="note">{DISCLAIMER}</div>', unsafe_allow_html=True)
 
