@@ -1,10 +1,15 @@
 streamlit==1.54.0
-numpy==1.26.4
-pandas==2.2.3
-scipy==1.16.1
-scikit-learn==1.5.2
+numpy==1.26.4; python_version < "3.13"
+numpy==2.3.5; python_version >= "3.13"
+pandas==2.2.3; python_version < "3.13"
+pandas==2.3.3; python_version >= "3.13"
+scipy==1.16.1; python_version < "3.13"
+scipy==1.16.3; python_version >= "3.13"
+scikit-learn==1.5.2; python_version < "3.13"
+scikit-learn==1.8.0; python_version >= "3.13"
 plotly==6.5.0
 statsmodels==0.14.6
-pyarrow==19.0.0
+pyarrow==19.0.0; python_version < "3.13"
+pyarrow==22.0.0; python_version >= "3.13"
 xgboost-cpu==2.1.4; sys_platform == "linux" and platform_machine == "x86_64"
 xgboost==2.1.4; sys_platform != "linux" or platform_machine != "x86_64"

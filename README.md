@@ -66,6 +66,6 @@ Dependencies are installed separately under their own terms. Streamlit uses Apac
 
 ## Streamlit Community Cloud
 
-After release approval, deploy the repository root on branch `main` with entry point `app.py` and Python 3.11. Only `requirements.txt` is needed. No secrets, account checks or external data services are required by the app.
+After release approval, deploy the repository root on branch `main` with entry point `app.py` and Python 3.11 or 3.14. The pinned Python 3.11 environment is recommended for reproducing the original benchmark. Only `requirements.txt` is needed. No secrets, account checks or external data services are required by the app.
 
 Under **Settings → Sharing → Who can view this app**, select **This app is public and searchable**. Open the direct app URL in a signed-out private browser window, change a control and download a result. Share the direct URL only after that check passes. [Community Cloud sharing](https://docs.streamlit.io/deploy/streamlit-community-cloud/share-your-app) · [Dependency setup](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/app-dependencies)
