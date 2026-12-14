@@ -3,7 +3,7 @@
 from pathlib import Path
 import numpy as np
 from sklearn.preprocessing import StandardScaler
-from xgboost import XGBRegressor
+from xgboost import Booster
 from .models import Suite, Recurrent, Statistical, GROUPS
 from .simulation import EXOG
 
@@ -54,7 +54,7 @@ def load(folder):
         radii = {k[:-6]: a[k] for k in a.files if k.endswith("radius")}
     s.trees = {}
     for m in GROUPS:
-        t = XGBRegressor(n_jobs=1)
+        t = Booster(params={"nthread": 1})
         t.load_model(str(folder / (m + ".json")))
         s.trees[m] = t
     return s, radii

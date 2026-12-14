@@ -3,7 +3,7 @@
 import numpy as np
 from sklearn.preprocessing import StandardScaler
 from statsmodels.regression.linear_model import OLS
-from xgboost import XGBRegressor
+from xgboost import Booster, XGBRegressor
 from .simulation import WEATHER, CALENDAR, EXOG
 
 GROUPS = {
@@ -169,6 +169,9 @@ class Suite:
             residual = list(self.residual(y0[-30:]))
             path = []
             tree_x = future[GROUPS[m]].to_numpy() if m in GROUPS else None
+            tree = self.trees.get(m)
+            if isinstance(tree, XGBRegressor):
+                tree = tree.get_booster()
             for j in range(len(future)):
                 xx = x[j : j + 29]
                 empty = xx[:, :0]
@@ -180,9 +183,9 @@ class Suite:
                     v = self.weekday[future.date.iat[j].weekday()]
                 elif m in self.stat:
                     v = self.stat[m].next(y, xx if m == "SARIMAX" else empty)
-                elif m in GROUPS:
+                elif isinstance(tree, Booster):
                     row = np.r_[lagrow(y), tree_x[j]].reshape(1, -1)
-                    v = self.trees[m].get_booster().inplace_predict(row)[0]
+                    v = tree.inplace_predict(row)[0]
                 elif m == "ARIMA–LSTM":
                     r = self.nets[m].next(residual, empty)
                     residual.append(r)
