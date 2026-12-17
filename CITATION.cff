@@ -5,5 +5,7 @@ type: software
 authors:
   - family-names: Mandlik
     given-names: Abhishek
+    orcid: "https://orcid.org/0009-0004-7616-3479"
 version: 1.0.0
 license: MIT
+repository-code: "https://github.com/AbhishekMandlik/demand-observatory"
