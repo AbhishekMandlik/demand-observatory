@@ -52,18 +52,18 @@ Read the [technical report](reports/study.md), [methodology and research referen
 
 The experiment entry point writes 13 configurations × 6 scenarios × 12 origins × 15 leads × 5 states for each seed. Each Parquet row identifies the state, origin, date, lead, scenario, seed, model, actual, forecast, seasonal baseline and both intervals. Default interventions last seven days at unit severity. The persistent shift spans the test period. Predictions are stored at full precision. Small numerical differences across hardware or library builds are possible.
 
-The source ZIP can regenerate the artifacts with the research dependencies. For an archival release, include the numeric artifacts, source, requirements, report, tests, screenshots and license. Confirm the author metadata and license choice, tag the reviewed repository and approve the GitHub/Zenodo release before assigning an archival identifier.
+Use the source archive from the [GitHub release](https://github.com/AbhishekMandlik/demand-observatory/releases) to work with a fixed version of the code, reports, and checked-in benchmark. See the commands above to regenerate the benchmark from that source.
 
 ## Authorship and licensing
 
 Abhishek Mandlik developed the research question and project brief. AI tools assisted with implementation, tests, experiment execution and documentation. The quantitative findings come from executed synthetic experiments. [Citation metadata](CITATION.cff)
 
-The proposed [MIT license](LICENSE) covers this project's original code, documentation and synthetic outputs. It permits reuse, modification and commercial redistribution with the copyright and permission notices intact. It provides no warranty. [MIT terms](https://opensource.org/license/mit)
+The [MIT license](LICENSE) covers this project's original code, documentation and synthetic outputs. It permits reuse, modification and commercial redistribution with the copyright and permission notices intact. It provides no warranty. [MIT terms](https://opensource.org/license/mit)
 
 Dependencies are installed separately under their own terms. Streamlit uses Apache 2.0, Plotly Python uses MIT, and NumPy, pandas, SciPy and scikit-learn use BSD-3-Clause. Statsmodels uses BSD terms. PyArrow and XGBoost use Apache 2.0. Offline tools include PyTorch (BSD-3-Clause), pytest (MIT) and Playwright (Apache 2.0). Package wheels can bundle components with additional licenses. Anyone redistributing dependencies should retain the applicable licenses and notices from each distribution. The repository includes no dependency wheels.
 
 ## Streamlit Community Cloud
 
-After release approval, deploy the repository root on branch `main` with entry point `app.py` and Python 3.11 or 3.14. The pinned Python 3.11 environment is recommended for reproducing the original benchmark. Only `requirements.txt` is needed. No secrets, account checks or external data services are required by the app.
+[Open the public demo](https://demand-observatory-2mfjmn6sbm2nxum338fyw3.streamlit.app/). To deploy your own copy, use the repository root with entry point `app.py` and Python 3.11 or 3.14. The pinned Python 3.11 environment is recommended for reproducing the original benchmark. Only `requirements.txt` is needed. No secrets, account checks or external data services are required by the app.
 
 Under **Settings → Sharing → Who can view this app**, select **This app is public and searchable**. Open the direct app URL in a signed-out private browser window, change a control and download a result. Share the direct URL only after that check passes. [Community Cloud sharing](https://docs.streamlit.io/deploy/streamlit-community-cloud/share-your-app) · [Dependency setup](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/app-dependencies)
