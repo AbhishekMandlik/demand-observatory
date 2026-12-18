@@ -11,6 +11,8 @@ An interactive electricity-demand forecasting study across five synthetic southe
 
 [![Forecast API CI](https://github.com/AbhishekMandlik/demand-observatory/actions/workflows/forecast-api.yml/badge.svg)](https://github.com/AbhishekMandlik/demand-observatory/actions/workflows/forecast-api.yml)
 
+[Live API docs](https://abhishek-demand-observatory-api.onrender.com/docs) · [Example forecast](https://abhishek-demand-observatory-api.onrender.com/v1/forecasts?horizon=3)
+
 [Run the FastAPI service, build the container, or inspect the MLflow benchmark logs](reports/api.md).
 
 ## Run locally
