@@ -1,5 +1,9 @@
 # Demand Observatory
 
+[![Synthetic demand spike and lagged forecast preview](https://abhishekmandlik.github.io/forecast-preview.png)](https://abhishekmandlik.github.io/#work)
+
+**Benchmark takeaway:** On five synthetic grids, the multivariate LSTM averaged 280.51 MW MAE versus 376.91 MW for seasonal naive. SARIMAX interval coverage declined under the unexpected shock.
+
 **Abhishek Mandlik · Independent computational demonstration**
 
 An internship motivated the 15-day horizon. The simulator, models and evaluation were developed independently.
