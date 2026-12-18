@@ -9,6 +9,10 @@ An interactive electricity-demand forecasting study across five synthetic southe
 > This is an independent computational research demonstration inspired by my previous experience in electricity demand forecasting. All electricity demand observations, weather variables and experimental scenarios are synthetically generated. No proprietary company data, confidential information or internal software has been used. The results are illustrative and do not represent actual electricity demand forecasts or validated operational models.
 
 
+[![Forecast API CI](https://github.com/AbhishekMandlik/demand-observatory/actions/workflows/forecast-api.yml/badge.svg)](https://github.com/AbhishekMandlik/demand-observatory/actions/workflows/forecast-api.yml)
+
+[Run the FastAPI service, build the container, or inspect the MLflow benchmark logs](reports/api.md).
+
 ## Run locally
 
 Use Python 3.11. This benchmark was regenerated on macOS ARM64 with pinned scientific packages. The Linux x86-64 runtime installs the CPU-only XGBoost distribution. On macOS, XGBoost may require the Homebrew libomp runtime.
