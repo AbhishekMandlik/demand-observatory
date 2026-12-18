@@ -25,5 +25,5 @@ jobs:
         run: |
           docker run -d --name demand-api -p 127.0.0.1:8000:8000 demand-observatory:test
           trap 'docker logs demand-api; docker rm -f demand-api' EXIT
-          curl --fail --retry 12 --retry-connrefused --retry-delay 2 http://127.0.0.1:8000/health
+          curl --fail --silent --show-error --max-time 5 --retry 20 --retry-all-errors --retry-delay 2 http://127.0.0.1:8000/health
           curl --fail 'http://127.0.0.1:8000/v1/forecasts?horizon=2'
